@@ -1,0 +1,1 @@
+Para agregar escenarios solo tiene que subirlo en fomato 10x10 y cambiar contador por el numero del escenario que desee jugar

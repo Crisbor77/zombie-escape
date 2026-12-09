@@ -1,0 +1,9 @@
+# Dependencias externas del proyecto Zombi Escape
+#
+# Interfaz grafica: tkinter, incluido en la biblioteca estandar de Python.
+#                   En Debian/Ubuntu se instala aparte: sudo apt install python3-tk
+# Carga de imagenes: Pillow (Pillow.Image y Pillow.ImageTk)
+#
+# Instalacion:  pip install -r requirements.txt
+
+Pillow>=10.0.0

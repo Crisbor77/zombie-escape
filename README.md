@@ -6,7 +6,8 @@ recorrer **10 escenarios** (mapas de 10×10) esquivando zombis con
 patrullaje y campo de visión, y llegar a la salida de cada nivel antes de que
 lo detecten.
 
-Proyecto académico del **Taller de Programación II**.
+Proyecto académico del **Taller de Programación II**, realizado en equipo por
+**Cristian** y **Esteban**.
 
 ---
 
@@ -105,8 +106,8 @@ Más detalles en [`agregar_escenarios.txt`](agregar_escenarios.txt).
 
 ## ✍️ Créditos
 
-- **Autor:** Cristian B.
-  Proyecto realizado como entregable del Taller de Programación II.
+- **Autores:** Cristian y Esteban
+  Proyecto realizado en equipo como entregable del Taller de Programación II.
 - **Enunciado del taller:** [`docs/Proyecto II Taller - Zombie Escape.pdf`](docs/Proyecto%20II%20Taller%20-%20Zombie%20Escape.pdf)
 - **Recursos gráficos:** los sprites del jugador (`jugador.png`) y del escondite
   (`escondite.png`) son ilustraciones originales creadas para este proyecto; el
